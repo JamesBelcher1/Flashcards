@@ -1,0 +1,185 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: black;
+}
+
+.container h1 {
+    font-size: 50px;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+/* CARD */
+
+.card {
+    background: white;
+    width: 650px;
+    height: 200px;
+    font-size: 50px;
+    border-radius: 10px;
+    border: 5px solid grey;
+}
+
+.card2 {
+    background: white;
+    width: 650px;
+    height: 200px;
+    font-size: 50px;
+    border-radius: 10px;
+    border: 5px solid grey;
+}
+
+.card2 h3 {
+    width: 100%;
+    text-align: center;
+}
+
+/* BUTTONS */
+
+.check {
+    padding-top: 25px;
+}
+
+.checkbutton {
+    width: 150px;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+
+    background: orange;
+}
+
+.checkbutton:hover {
+    background: rgb(249, 192, 86);
+    transform: scale(1.1);
+}
+
+.buttons {
+    padding-top: 30px;
+}
+
+.first,
+.last,
+.previous,
+.next {
+    width: 150px;
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.first {
+    background: blue;
+    transition: background 0.5s;
+    font-size: 30px;
+    padding-top: 5px;
+}
+
+.first:hover {
+    background: rgb(0, 136, 255);
+    transform: scale(1.1);
+}
+
+.last {
+    background: yellow;
+    transition: background 0.5s;
+    font-size: 30px;
+    padding-top: 5px;
+}
+
+.last:hover {
+    background: rgb(255, 250, 156);
+    transform: scale(1.1);
+}
+
+.previous {
+    background: red;
+    transition: background 0.5s;
+    font-size: 30px;
+    padding-top: 5px;
+}
+
+.previous:hover {
+    background: rgb(252, 82, 82);
+    transform: scale(1.1);
+}
+
+.next {
+    background: green;
+    transition: background 0.5s;
+    font-size: 30px;
+    padding-top: 5px;
+}
+
+.next:hover {
+    background: rgb(6, 211, 6);
+    transform: scale(1.1);
+}
+
+
+
+/* BUTTONS END */
+
+
+
+
+/* END OF STYLES SHEET */
+
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+
+.prompt {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    padding-bottom: 20px;
+}
+
+.definition {
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+}
+
+.card2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    display: none;
+    font-size: 20px;
+    font-style: italic;
+}
+
+.check {
+    display: flex;
+    justify-content: center;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}

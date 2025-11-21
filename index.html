@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://cdn.boxicons.com/3.0.3/fonts/basic/boxicons.min.css' rel='stylesheet'>
+    
+    <title>Flashcards</title>
+</head>
+<body onload="showCard()">
+
+    <div class="container">
+        <h1 class="hero">HTML/CSS Flashcards</h1>
+    </div>
+
+    <div class="prompt">
+        <div class="card" id="term">
+            <p class="content">Term</p>
+        </div>
+    </div>
+
+    <div class="definition">
+        <div class="card2" id="definition">
+            <h3 class="content">Definition</h3>
+        </div>
+    </div>
+
+    <div class="check">
+        <button type="button" class="checkbutton" id="check">Check Definition</button>
+    </div>
+
+    <div class="buttons">
+        <button type="button" class="first" id="first"><i class='bx  bx-first'></i></button>
+        <button type="button" class="previous" id="previous"><i class='bx  bx-arrow-big-left'></i></button>
+        <button type="button" class="next" id="next"><i class='bx  bx-arrow-big-right'></i></button>
+        <button type="button" class="last" id="last"><i class='bx  bx-last'></i></button>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
